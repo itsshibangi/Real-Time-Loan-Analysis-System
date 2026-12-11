@@ -1,0 +1,20 @@
+{
+  "risk_accuracy": 0.7595,
+  "risk_roc_auc": 0.7763,
+  "limit_mae": 42548.51,
+  "feature_importance": {
+    "credit_score": 0.2617,
+    "credit_utilization": 0.1796,
+    "employment_years": 0.1226,
+    "debt_to_income": 0.0662,
+    "dependents": 0.0547,
+    "existing_debt": 0.0541,
+    "loan_amount_requested": 0.0489,
+    "disposable_income": 0.0466,
+    "monthly_expenses": 0.0446,
+    "annual_income": 0.0416,
+    "age": 0.0355,
+    "previous_defaults": 0.0268,
+    "loan_term_months": 0.0171
+  }
+}
